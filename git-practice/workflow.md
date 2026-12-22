@@ -25,3 +25,9 @@
 4. Stage changes using git add.
 5. Commit changes with a meaningful message.
 6. Push commits to GitHub.
+
+## Branching Practice
+
+- Created a feature branch using git switch -c.
+- Worked independently from the main branch.
+- Prepared changes for a pull request.
