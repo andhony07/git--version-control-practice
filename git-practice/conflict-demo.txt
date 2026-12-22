@@ -1,1 +1,3 @@
+Status: original
 Status: updated by branch B
+Resolution: Both changes were retained after reviewing the conflict.
